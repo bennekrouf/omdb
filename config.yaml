@@ -1,0 +1,3 @@
+omdb_api_key: "5bc07ffb"
+omdb_base_url: "http://www.omdbapi.com/"
+min_rating: 7.0
